@@ -20,7 +20,7 @@ Every meeting will also have an issue created following the next template
 - [ ] Add notes and summary to issue
 - [ ] Add notes, key information and decisions to the meetings folder
 - [ ] Create a link to access it from the memoire folder
-- [ ] Create a list with the next steps to follow
+- [ ] Create a task with the next steps to follow
 
 ### Date and time
 
