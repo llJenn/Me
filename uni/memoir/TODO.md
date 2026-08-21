@@ -1,25 +1,19 @@
-# Memoir To-Do List
+# READ ME
 
-## Planning
-- [ ] Outline main chapters
-- [ ] Identify key life events to cover
-- [ ] Decide on writing style and tone
-- [ ] Create timeline of events
+After a meeting, or after finishing a task, the status of the memoire will be evaluated and a new task will be created to continue with the job.
+Follow the next template to create the task.
 
-## Writing
-- [ ] Write chapter 1
-- [ ] Write chapter 2
-- [ ] Write chapter 3
-- [ ] Write introduction
-- [ ] Write conclusion
+Thank you for following the rules!! 
+Keep working
+U got this :D
 
-## Editing
-- [ ] First draft review
-- [ ] Grammar and spelling check
-- [ ] Fact-check all events
-- [ ] Get feedback from readers
 
-## Final Steps
-- [ ] Format for publication
-- [ ] Create cover design
-- [ ] Publish or share
+### Description
+
+### Decisions 
+
+### To Do
+
+- [ ] 
+- [ ] 
+
