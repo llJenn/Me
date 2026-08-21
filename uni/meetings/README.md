@@ -6,6 +6,7 @@ After every meeting a text document [.md] will be created in the folder meetings
 
 Every meeting will also have an issue created following the next template
 
+------
 
 ### Meeting description
 
