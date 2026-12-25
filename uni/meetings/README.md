@@ -12,7 +12,7 @@ Every meeting will also have an issue created following the next template
 
 ### Before the meeting
 
-- [ ] Schedule meeting with guests
+- [ ] Schedule meeting 
 - [ ] Create issue to add the notes and summary related to it
 - [ ] Define meeting agenda
 
